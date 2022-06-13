@@ -1,4 +1,0 @@
-# Requisitos SDNotes 
-# Requisitos Funcionales 
-
-* 
