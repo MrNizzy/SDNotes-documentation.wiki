@@ -39,5 +39,5 @@
 
 [PestañaLogin](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Login.png?raw=true)
 
-[PestañaRegistronuevousuario]()
+[PestañaRegistronuevousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Registrarse.png?raw=true)
  
