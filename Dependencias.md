@@ -43,4 +43,4 @@
  
 [PestañaHome](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Principal.png?raw=true)
 
-[PestañaAsignaturas]()
+[PestañaAsignaturas](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/nuevaAsignaturaynotas.png?raw=true)
