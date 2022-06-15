@@ -42,3 +42,5 @@
 [PestañaRegistronuevousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Registrarse.png?raw=true)
  
 [PestañaHome](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Principal.png?raw=true)
+
+[PestañaAsignaturas]()
