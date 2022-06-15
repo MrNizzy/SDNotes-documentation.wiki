@@ -32,4 +32,7 @@
 
 
 # Diseño Arquitectónico
+#### Para el diseño arquitectónico se usó las herramientas tecnológicas “Inkscape” y “Figma”
+**Prototipo de alta fidelidad**
+[Logo]=()
  
