@@ -58,3 +58,37 @@
 [Iniciosesion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Iniciosesion.png?raw=true)
 
 [Registrousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Registrarse.png?raw=true)
+
+# Alcance funcional del proyecto 
+
+SDN agendará las notas, los pendientes universitarios (exámenes, exposiciones, tareas, etc.) y creará un muro de apuntes hechos por estudiantes de la Universidad del Valle (Univalle)
+
+**Objetivo General:**
+Desarrollar una aplicación móvil que le permita a la comunidad educativa de la Universidad del Valle registrar el horario, las asignaturas, actividades y eventos universitarios
+
+**Objetivos específicos:**
+
+* Analizar las horas específicas de las materias para generar el horario y disponibilidad de tiempo del estudiante
+* Producir un aplicativo amigable, fácil de usar y con metáforas visuales para el entendimiento de la aplicación
+* Proporcionar opciones para registrar notas, materias, actividades y eventos
+* Organizar todo el entorno universitario en una aplicación, para tener a la mano todas las tareas o actividades por realizar en el semestre
+
+**Recursos:**
+
+* Equipo de trabajo para la creación de la aplicación (4 personas para distintos roles), 4 horas cada semana
+* Computadoras(portátiles o escritorio) de cada integrante, para aportar cada semana en el proyecto
+* Dinero para gastos en la aplicación y externos (800.000)
+
+**Entregables**
+
+* Actividades para cada miembro del equipo, 7 de marzo
+
+Primera entrega del proyecto, fecha asignada por el profesor. La entrega consta de:
+* a. Documento de diseño arquitectónico
+* b. Documento de alcance funcional 	
+* c. Documento de revisión del mercado si se quiere diseñar y construir una aplicación para aprovechar una oportunidad 
+* d. Los artefactos que propone la metodología utilizada 
+* e. Modelo relacional de base de datos
+* f. Los Mockups de la GUI (Pencil Project, a mano o Balsamiq Mockups)
+
+Segunda entrega del proyecto, la fecha de entrega es asignada por el profesor y esta tendrá como objetivo la demostración de un demo Live en Android superior a 7.0, además de su manual de usuario
