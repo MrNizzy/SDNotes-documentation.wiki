@@ -51,4 +51,4 @@
 
 **Mockups del software**
 
-[Perfil]()
+[Perfil](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/BarraDeslizante.png?raw=true)
