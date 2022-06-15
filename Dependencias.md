@@ -29,3 +29,7 @@
 
 
 # Funcionalidades
+
+
+# Diseño Arquitectónico
+ 
