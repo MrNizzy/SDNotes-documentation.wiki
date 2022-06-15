@@ -38,4 +38,6 @@
 [Logo](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Logo.png?raw=true)
 
 [PestañaLogin](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Login.png?raw=true)
+
+[PestañaRegistronuevousuario]()
  
