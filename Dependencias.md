@@ -1,4 +1,31 @@
-# Requisitos
+# Requerimientos de SDNotes
+## Requerimientos funcionales
+* El sistema permite el registro a los nuevos usuarios (Google)
+* El sistema otorga a los nuevos usuarios una barra de desplazamiento para la configuración de su perfil (nombre usuario, icono, imagen, configuración de la cuenta, preferencias, acerca de, compartir, cerrar sesión)
+* En caso de olvidar la contraseña usada para el inicio de sesión, el sistema permitirá cambiar la contraseña enviando notificación en el correo 
+* El sistema permite al usuario, registrar nuevas asignaturas y notas, modificar y eliminar
+* El sistema permite al usuario la creación de un horario, contando con una plantilla que puede personalizar(día, hora de inicio, hora de finalización)
+* Se puede realizar, en caso de que el usuario lo requiera, cálculos rápidos de notas en la app (¿Cuánto le falta para pasar la materia?, ¿Qué calificaciones teniendo en cuenta los porcentajes me permiten pasar la materia?, etc.)
+* Permite mostrar en la pantalla del celular el horario del estudiante de forma (horizontal o vertical)
+* Si quiere podrá cambiar la asignatura de un día a otro solo seleccionándola con el mouse del PC o clic en pantalla del celular  
+
+## Requerimientos no funcionales 
+**Requerimientos de usabilidad**
+* El usuario deberá ingresar en las notas solo valores enteros, doublé y flotantes, no aceptará cadena de texto, símbolos y caracteres especiales 
+* El sistema no permitirá que a la hora del usuario registrar una asignatura, se coloquen símbolos solo acepta cadena de texto
+* Los créditos de las asignaturas deben ser valores enteros, si se llegara a presentar un valor diferente el sistema no lo permitirá guardar dicho valor escrito
+* El software cuenta con una interfaz sencilla y fácil de usar por cualquier usuario (no necesita entendimiento complejo del funcionamiento de la app)
+
+**Requerimientos de portabilidad**
+* El software puede ser compilado en diversas plataformas (Android, web)
+
+**Requerimientos de fiabilidad**
+* En cuanto al periodo en que puede trabajar este programa de software, contiene una base de datos bastante completa que no presentara fallos durante varias décadas
+* El programa de software se mantendrá siempre con la actualizaciones más reciente para evitar los menores errores posibles en su uso 
+
+**Requerimientos de eficiencia**
+* El sistema maneja un tiempo de respuesta en tiempo real, permite al usuario realizar varias acciones a la vez sin ningún contratiempo
+* El sistema permite la conexión al mismo  tiempo  de más de 100 usuarios
 
 
 # Funcionalidades
