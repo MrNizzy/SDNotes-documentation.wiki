@@ -56,3 +56,5 @@
 [Home](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Principal.png?raw=true)
 
 [Iniciosesion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Iniciosesion.png?raw=true)
+
+[Registrousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Registrarse.png?raw=true)
