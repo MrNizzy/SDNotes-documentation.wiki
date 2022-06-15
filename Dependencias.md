@@ -35,5 +35,5 @@
 #### Para el diseño arquitectónico se usó las herramientas tecnológicas “Inkscape” y “Figma”
 **Prototipo de alta fidelidad**
 
-[Logo]=(https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Logo.png?raw=true)
+[Logo](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Logo.png?raw=true)
  
