@@ -48,3 +48,7 @@
 [PestañaAsignaturas](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Notas.png?raw=true)
 
 [PestañaPerfil](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/BarraDeslizante.png?raw=true)
+
+**Mockups del software**
+
+[Perfil]()
