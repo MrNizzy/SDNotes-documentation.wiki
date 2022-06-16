@@ -35,51 +35,33 @@
 ### Para el diseño arquitectónico se usó las herramientas tecnológicas “Inkscape” y “Figma”
 **Prototipo de alta fidelidad**
 
-[Logo](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Logo.png?raw=true)
+![Logo](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Logo.png?raw=true) ![PestañaLogin](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Login.png?raw=true) ![PestañaRegistronuevousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Registrarse.png?raw=true) ![PestañaHome](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Principal.png?raw=true) ![PestañaAsignaturas](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Notas.png?raw=true) ![PestañaPerfil](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/BarraDeslizante.png?raw=true) ![PestañaNuevasasignaturasynotas](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/nuevaAsignaturaynotas.png?raw=true)
 
-[PestañaLogin](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Login.png?raw=true)
+## **Mockups del software**
 
-[PestañaRegistronuevousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Registrarse.png?raw=true)
- 
-[PestañaHome](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Principal.png?raw=true)
-
-[PestañaNuevasasignaturasynotas](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/nuevaAsignaturaynotas.png?raw=true)
-
-[PestañaAsignaturas](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/Notas.png?raw=true)
-
-[PestañaPerfil](https://github.com/MrNizzy/SDNotes-documentation/blob/main/images/BarraDeslizante.png?raw=true)
-
-**Mockups del software**
-
-[Perfil](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/BarraDeslizante.png?raw=true)
-
-[Home](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Principal.png?raw=true)
-
-[Iniciosesion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Iniciosesion.png?raw=true)
-
-[Registrousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Registrarse.png?raw=true)
+![Perfil](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/BarraDeslizante.png?raw=true) ![Home](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Principal.png?raw=true) ![Iniciosesion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Iniciosesion.png?raw=true) ![Registrousuario](https://github.com/MrNizzy/SDNotes-documentation/blob/main/mockups-prototipo-funcional/Registrarse.png?raw=true)
 
 # Alcance funcional del proyecto 
 
 SDN agendará las notas, los pendientes universitarios (exámenes, exposiciones, tareas, etc.) y creará un muro de apuntes hechos por estudiantes de la Universidad del Valle (Univalle)
 
-**Objetivo General:**
+## **Objetivo General:**
 Desarrollar una aplicación móvil que le permita a la comunidad educativa de la Universidad del Valle registrar el horario, las asignaturas, actividades y eventos universitarios
 
-**Objetivos específicos:**
+## **Objetivos específicos:**
 
 * Analizar las horas específicas de las materias para generar el horario y disponibilidad de tiempo del estudiante
 * Producir un aplicativo amigable, fácil de usar y con metáforas visuales para el entendimiento de la aplicación
 * Proporcionar opciones para registrar notas, materias, actividades y eventos
 * Organizar todo el entorno universitario en una aplicación, para tener a la mano todas las tareas o actividades por realizar en el semestre
 
-**Recursos:**
+## **Recursos:**
 
 * Equipo de trabajo para la creación de la aplicación (4 personas para distintos roles), 4 horas cada semana
 * Computadoras(portátiles o escritorio) de cada integrante, para aportar cada semana en el proyecto
 * Dinero para gastos en la aplicación y externos (800.000)
 
-**Entregables**
+## **Entregables**
 
 * Actividades para cada miembro del equipo, 7 de marzo
 
@@ -101,7 +83,7 @@ Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de
 
 **Resultados referente a la investigación de la popularidad de implementar la idea(Imagen)**
 
-[Imagen](https://user-images.githubusercontent.com/102494596/173990765-23deb8c3-8b35-40cc-b1df-c3dccae7abe0.png)
+![Imagen](https://user-images.githubusercontent.com/102494596/173990765-23deb8c3-8b35-40cc-b1df-c3dccae7abe0.png)
 
 # Marco metodológico
 
