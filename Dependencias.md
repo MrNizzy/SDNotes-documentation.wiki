@@ -103,3 +103,29 @@ Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de
 
 [Imagen](https://user-images.githubusercontent.com/102494596/173990765-23deb8c3-8b35-40cc-b1df-c3dccae7abe0.png)
 
+# Marco metodológico
+
+### Mecanismos usados para el análisis del problema planteado:
+
+* Se realizó en una reunión presencial, una lluvia de ideas para mirar el programa que se iba a escoger considerando la solución a resolver de un problema dado, en nuestro caso “aplicación de notas para estudiantes”. En aquella misma reunión se acordó el día y la hora para trabajar en el aplicativo y se determinaron las funcionalidades
+* A la semana siguiente definimos roles, hicimos un bosquejo general del sistema y nos repartimos actividades
+* Otro punto importante que se estableció durante las reuniones, fue tomarnos un corto periodo de tiempo antes de comenzar la hora de trabajo, para hablar de lo trabajado en la semana por persona o equipo de trabajo
+
+### Explicación con puntos exactos usando el método Case: 
+
+**Planificación:** Una herramienta indispensable para el trabajo de la documentación del proyecto fue “Google Docs”, Nos permite un trabajo continuo entre varias personas en línea, donde cada uno puede colocar pequeña o grande información respecto al proyecto en sí, al igual se usó la herramienta GitHub para compartir en tiempo real cambios realizada en el código, cambios hechos en la documentación, con su respectiva descripción y nombre del desarrollador que realizó dicho cambio. Una app necesaria para el intercambio de información acerca del proyecto utilizado fue “Slack”
+
+**Análisis:** Las herramientas que se emplearon para el análisis del problema a abordar, varían según el entorno a aplicar, algunas de estas son: “información adicional investigativa”, “lluvia de ideas”, “bosquejo en tablero”, “pensamiento libre”, “árbol del problema”
+
+**Diseño:** Aquí se dispuso de la aplicación “Inkscape” y “Figma”, esta nos permitió realizar un prototipo esencial del sistema donde se puede observar las diferentes ventanas previstas para este como son: “Login”, “Nuevo usuario”, “Cálculos de Notas”, “Asignaturas”, “Creación de nuevas Notas y Asignaturas”, “Barra de desplazamiento(Perfil)”
+
+**Implementación:** Para desarrollar la app que satisfaga el problema abordado, se desarrolló en un lenguaje adaptable a las necesidades tanto de programación, como la interfaz mostrada al usuario. Flutter fue el entorno de desarrollo que se estableció para mostrar los cambios que se iban realizando en el programa en tiempo real(pantalla), mientras que el lenguaje usado proviene del mismo entorno de desarrollo para este caso (Dart)
+
+**Pruebas:** En el momento en que se presentaba la opción de realizar una de las pruebas en el proyecto, se realizaba la prueba para ver si los resultados obtenidos eran los esperados, esto evitaba tener errores en un futuro cercano en la creación de todo el código(especificación más detallada en el plan de pruebas)
+
+
+
+
+
+
+
