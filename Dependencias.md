@@ -92,3 +92,13 @@ Primera entrega del proyecto, fecha asignada por el profesor. La entrega consta 
 * f. Los Mockups de la GUI (Pencil Project, a mano o Balsamiq Mockups)
 
 Segunda entrega del proyecto, la fecha de entrega es asignada por el profesor y esta tendrá como objetivo la demostración de un demo Live en Android superior a 7.0, además de su manual de usuario
+
+# Revisión del mercado, Se puede aprovechar esta idea para desarrollar una aplicación en la actualidad?
+
+En el mercado actual tecnológico las aplicaciones para celulares están muy de moda en adolescentes, niños y personas adultas, una gran parte del sector de personas que usan aplicaciones, se debe a necesitar herramientas de organización académicas para los colegios, universidades, escuelas, instituciones de educación, etc. algunas de las aplicaciones más conocidas por los estudiantes son: “Student organizer”, “MyHomeWork”, “Student planner”, “OneDrive”, “Dropbox”, “Evernote”, “Time planner”, “Kindle”, etc. Basándonos en el número de descargas que estas tienen por año alrededor del mundo, se ve muy viable desarrollar una aplicación similar a estas, la diferencia se establece en las funcionalidades extras, interfaz, manejo de la app(si es agradable a la vista del usuario y fácil de usar), que nosotros ofrezcamos en el desarrollo de la app.
+
+Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de las personas utilizan un dispositivo móvil en su día a día, debido a varios factores el trabajo, los colegios u otros entornos que les demandan el uso de este, consideremos que en nuestros días la educación es la manera más usada para asegurar un futuro prometedor, realizando un estudio complejo en distintas páginas web, podemos afirmar que se encuentran hoy en día alrededor de 700000 millones de personas estudiando en alguna institución educativa y si consideramos que cerca del 90% de estos deben usar algún dispositivo móvil y necesariamente alguna aplicación académica para poder organizar sus respectivos datos, esta idea se puede aprovechar de muchas maneras por eso se considera una de las razones de nosotros para elegir y desarrollar a largo plazo la idea.
+
+**Resultados referente a la investigación de la popularidad de implementar la idea(Imagen)**
+
+[Imagen]()
