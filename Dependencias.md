@@ -101,4 +101,5 @@ Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de
 
 **Resultados referente a la investigación de la popularidad de implementar la idea(Imagen)**
 
-[Imagen]()
+[Imagen](https://user-images.githubusercontent.com/102494596/173990765-23deb8c3-8b35-40cc-b1df-c3dccae7abe0.png)
+
