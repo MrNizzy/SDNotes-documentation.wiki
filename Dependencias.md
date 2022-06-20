@@ -191,13 +191,15 @@ Check | Edwin Burgos, Brallan Hernández, Luis Marín, David Ospina
 
 ![um1](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Planificaci%C3%B3n-uso-metodol%C3%B3gico/Rol.png?raw=true)
 
-![um2](https://user-images.githubusercontent.com/102494596/174683331-884ae00a-3c60-4f16-b4bb-0e179b0b14aa.png)
+![um2](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Planificaci%C3%B3n-uso-metodol%C3%B3gico/tiempo,actividades.png?raw=true)
 
 # Diagramas
 
 Se uso el programa web "diagrams.net" para la realización del diagrama de casos de uso, diagrama entidad-relacion y diagrama de clase 
 
 **Diagrama entidad-relacion**  
+
+
 
 
 
