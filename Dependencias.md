@@ -189,7 +189,7 @@ Check | Edwin Burgos, Brallan Hernández, Luis Marín, David Ospina
 
 # Planificación del uso metodológico 
 
-![um1](https://user-images.githubusercontent.com/102494596/174683248-4430c2c5-6e38-4e7d-b622-4c9bc1cf0cae.png)
+![um1](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Planificaci%C3%B3n-uso-metodol%C3%B3gico/Rol.png?raw=true)
 
 ![um2](https://user-images.githubusercontent.com/102494596/174683331-884ae00a-3c60-4f16-b4bb-0e179b0b14aa.png)
 
