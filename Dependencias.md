@@ -166,7 +166,8 @@ Se puede observar en la correspondiente tabla que las puntuaciones dadas respect
    * No exceder el cien por ciento de la nota. 
 
 ![baja fidelidad](https://github.com/MrNizzy/SDNotes-documentation/blob/main/prototipos-baja-fidelidad/Aspectoglobal.png?raw=true)
-![SDNotes](https://user-images.githubusercontent.com/102494596/174680837-cfe03968-c38e-4db8-8dcb-41003b111ee0.png)
+
+![SDNotes](https://github.com/MrNizzy/SDNotes-documentation/blob/main/prototipos-baja-fidelidad/Calculosrapidosyporcentajes.png?raw=true)
 
 **Rol de cada integrante del grupo de trabajo**
 
