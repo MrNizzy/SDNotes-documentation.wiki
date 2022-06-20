@@ -205,6 +205,9 @@ Se uso el programa web "diagrams.net" para la realización del diagrama de casos
 
 ![Entidad-relacion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Diagramas-Proyecto/Casouso.png?raw=true)
 
+**Diagrama de clase**
+
+![Entidad-relacion]()
 
 
 
