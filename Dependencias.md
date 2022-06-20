@@ -121,14 +121,11 @@ Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a4d1cec5-7fff-34a4-62df-fbc2b6602f38"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-026bd01e-7fff-50d4-0903-11b38ac1040c"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Criterios de selección | Mobile-d | Hybrid Methodology Design | Mobile Development Process Spiral
 -- | -- | -- | --
-Presencia internet 
 Google trends | 3 | 1 | 2
-Google scholar | 1 | 3 | 2
-Google trends | 3 | 1 | 2 
 Google scholar | 1 | 3 | 2
 Documentación | 2 | 3 | 1
 Certificación | 2 | 2 | 1
@@ -141,6 +138,69 @@ Puntuaciones totales | 19 | 16 | 13
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+Se puede observar en la correspondiente tabla que las puntuaciones dadas respecto a las metodologías varían de acuerdo al entorno pedido, en el primer criterio de presencia en internet podemos observar que muchas personas alrededor del mundo en los últimos cinco años buscan Mobile-d en contrario con Google scholar dónde las búsquedas se minimizan y así los resultados de este varían en los criterios posteriores en los diferentes buscadores usados igual que en las otras dos metodologías, para nuestro caso como se puede ver es mejor el uso de la metodología Mobile-d, ya que los criterios expuesto en las diferentes categorías que se presentan se acomodan más a nuestras necesidades.
+
+# Modelos y Recursos
+
+### Modelo relacional de base de datos 
+
+
+
+
+
+# Prototipo de baja fidelidad de las ideas y funcionalidades de la App
+
+**Cálculos rápidos**
+   
+1. Asignaturas 
+   * Créditos (Total por periodo y créditos por asignatura) 
+2. Periodos/cortes académicos. 
+   * Categorías de notas. 
+   * Reglas para categorías. 
+       1. Mejor nota. 
+       2. Adicionar valor a una nota. 
+       3. Promedio entre notas. 
+   * Importar períodos para cálculos rápidos de asignaturas y que se permita exportar los datos guardados. 
+   * Nombres de etiqueta para las notas. 
+   * No exceder el cien por ciento de la nota. 
+
+![baja fidelidad](https://user-images.githubusercontent.com/102494596/174680547-78be1cba-1cd0-48c0-a959-d196628f0e76.png)
+![SDNotes](https://user-images.githubusercontent.com/102494596/174680837-cfe03968-c38e-4db8-8dcb-41003b111ee0.png)
+
+**Rol de cada integrante del grupo de trabajo**
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-20a71ae8-7fff-f971-7156-80a1e00f66ce"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+ROL (en que se enfocó del proyecto) | Nombre del estudiante
+-- | --
+StakeHolder | Edwin Burgos, Brallan Hernández, Luis Marín, David Ospina
+Front-End | Edwin Burgos, Brallan Hernández, Luis Marín
+Back-End | Brallan Hernández, David Ospina
+Documentation | Edwin Burgos, Luis Marín
+Check | Edwin Burgos, Brallan Hernández, Luis Marín, David Ospina
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+# Planificación del uso metodológico 
+
+![um1](https://user-images.githubusercontent.com/102494596/174683248-4430c2c5-6e38-4e7d-b622-4c9bc1cf0cae.png)
+
+![um2](https://user-images.githubusercontent.com/102494596/174683331-884ae00a-3c60-4f16-b4bb-0e179b0b14aa.png)
+
+# Diagramas
+
+Se uso el programa web "diagrams.net" para la realización del diagrama de casos de uso, diagrama entidad-relacion y diagrama de clase 
+
+**Diagrama entidad-relacion**  
+
+
+
+
 
 
 
