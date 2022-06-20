@@ -203,7 +203,7 @@ Se uso el programa web "diagrams.net" para la realización del diagrama de casos
 
 **Diagrama caso de uso**
 
-![Entidad-relacion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Diagramas-Proyecto/Entidad-Relacion.png?raw=true)
+![Entidad-relacion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Diagramas-Proyecto/Casouso.png?raw=true)
 
 
 
