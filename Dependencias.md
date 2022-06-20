@@ -207,7 +207,7 @@ Se uso el programa web "diagrams.net" para la realización del diagrama de casos
 
 **Diagrama de clase**
 
-![Entidad-relacion]()
+![Entidad-relacion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Diagramas-Proyecto/Clase.png?raw=true)
 
 
 
