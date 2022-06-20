@@ -107,6 +107,46 @@ Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de
 
 **Pruebas:** En el momento en que se presentaba la opción de realizar una de las pruebas en el proyecto, se realizaba la prueba para ver si los resultados obtenidos eran los esperados, esto evitaba tener errores en un futuro cercano en la creación de todo el código(especificación más detallada en el plan de pruebas)
 
+# Metodología
+
+**Metodología Mobile-d:** La utilizamos debido a que somos un equipo pequeño, cada uno conoce las debilidades y fuerzas de los integrantes, además esta sirve para desarrollar aplicaciones y responde bien a los cambios que se puedan dar durante la implementación del proyecto. Permite interactuar constantemente entre el equipo de trabajo con el cliente, así como de responder rápidamente a los cambios que se puedan producir durante la etapa de desarrollo del proyecto, permitiendo la reducción de tiempos de producción.
+
+### Razones por las que se selecciono la metodología Mobile-d
+
+* está subdividida en 5 fases específicas, lo que nos permite un desarrollo de manera fácil, específica y rápida
+* cada fase específica contiene una breve explicación y ejemplos que me permiten entender cómo abarcar cada punto 
+* es fácil de entender y desarrollar, en caso de equipos pequeños de trabajo es la mejor opción
+
+**Nota: El sistema de puntuación(evaluación) será numérico en un rango de: 1-3, dónde 3 es el primero, 2 el segundo y 1 es la mínima calificación(último)**
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a4d1cec5-7fff-34a4-62df-fbc2b6602f38"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="center">
+
+Criterios de selección | Mobile-d | Hybrid Methodology Design | Mobile Development Process Spiral
+-- | -- | -- | --
+Presencia internet 
+Google trends | 3 | 1 | 2
+Google scholar | 1 | 3 | 2
+Google trends | 3 | 1 | 2 
+Google scholar | 1 | 3 | 2
+Documentación | 2 | 3 | 1
+Certificación | 2 | 2 | 1
+Training | 3 | 2 | 1
+Comunidades | 3 | 1 | 2
+Presencia empresarial | 2 | 2 | 3
+Proyectos de software | 3 | 2 | 1
+Puntuaciones totales | 19 | 16 | 13
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+
+
+
+
+
 
 
 
