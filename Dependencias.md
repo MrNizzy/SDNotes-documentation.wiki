@@ -121,7 +121,7 @@ Un estudio realizado en el 2020 en todo el mundo asegura que alrededor de 67% de
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a4d1cec5-7fff-34a4-62df-fbc2b6602f38"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="center">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a4d1cec5-7fff-34a4-62df-fbc2b6602f38"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Criterios de selección | Mobile-d | Hybrid Methodology Design | Mobile Development Process Spiral
 -- | -- | -- | --
