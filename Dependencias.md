@@ -145,7 +145,7 @@ Se puede observar en la correspondiente tabla que las puntuaciones dadas respect
 
 ### Modelo relacional de base de datos 
 
-![Entidad-relacion]()
+![base-datos](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Diagramas-Proyecto/Basedatos.png?raw=true)
 
 # Prototipo de baja fidelidad de las ideas y funcionalidades de la App
 
