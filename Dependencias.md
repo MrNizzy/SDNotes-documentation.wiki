@@ -207,6 +207,102 @@ Se uso el programa web "diagrams.net" para la realización del diagrama de casos
 
 ![Entidad-relacion](https://github.com/MrNizzy/SDNotes-documentation/blob/main/Diagramas-Proyecto/Clase.png?raw=true)
 
+# Plan de pruebas 
+
+**Objetivo:** Tiene como objetivo orientar el esfuerzo de pruebas a realizar a los distintos software creados, identificando y detallando las pruebas más importantes realizadas para que el equipo de desarrollo pueda enfocarse en la ejecución del programa guiándose de puntos ya establecidos convenientes en el desarrollo del software y pueda responder de forma adecuada a los cambios que vaya teniendo el proyecto.
+
+Niveles de pruebas que se tendrán en cuenta durante el desarrollo de la App, cumpliendo el objetivo correspondiente a cada fase de prueba para evitar errores o fallas que se pudieran presentar en un futuro en la parte lógica del código o en la parte de interfaz.
+
+**Nivel de prueba (Unitario)**
+
+1. ¿Qué hay que probar? 
+
+R// Se probará el programa de software 
+
+2. ¿Qué se va a probar? 
+
+R// Se probará si el programa presenta errores en el momento de usar datos pertinentes a este o en el algoritmo lógico
+
+3. ¿Cómo se va a probar? 
+
+R// Los programadores del equipo de trabajo se encargaran de hacer un análisis profundo sobre las funciones internas de un módulo
+
+4. ¿Cuándo vas a probar? 
+
+R// Al momento de terminar una funcionalidad nueva, crear restricción a algún método o agregar una acción que debe realizar el programa
+
+5. Criterios de comienzo 
+
+Datos
+
+6. Criterios de finalización 
+
+el correcto funcionamiento de todas las funciones internas que abarquen el programa
+
+7. Entorno 
+
+R// desarrollo
+
+8. Riesgos 
+
+R//
+   * Se puede presentar al momento de la evaluación de errores posibles en los datos, que el determinado tipo de dato establecido a una variable no concuerde con la necesidad del usuario o produzca redundancia al no haber manejado los límites correctos
+   * Al momento de la evaluación de errores posibles en el algoritmo, se puede presentar un llamado erróneo a una función método, así mismo puede ocurrir un error en el main a la hora de crear el objeto correspondiente a un método que  se quiere incluir en este espacio 
+
+9. Revisión y aprobación
+
+aprobado  
+
+**Nivel de prueba (Integración)**
+
+1. ¿Qué hay que probar? 
+
+R// Se probará el programa de software 
+
+2. ¿Qué se va a probar? 
+
+R// Se probará si la interfaz del programa presenta errores en su funcionamiento y relación entre los componentes del sistema
+
+3. ¿Cómo se va a probar? 
+
+R// Los programadores del equipo de trabajo se encargaran de hacer un análisis profundo observando si las tareas que debe hacer la interfaz funcionan correctamente 
+
+4. ¿Cuándo vas a probar? 
+
+R// Al momento de terminar la creación de una nueva tarea, se debe probar su funcionamiento en el programa, y si cumple con lo establecido anteriormente hecho por el programador
+
+5. Criterios de comienzo 
+
+componente del sistema
+
+6. Criterios de finalización 
+
+módulo  que funcione como lo esperado por el programador
+
+7. Entorno 
+
+R// desarrollo
+
+8. Riesgos 
+
+R//
+   * Se puede presentar al momento de seleccionar una de las opciones creadas, que en la interfaz no funcione correctamente todos sus módulos 
+   * Los módulos pueden llegar a llegar a presentar errores a la hora de realizar la relación entre ellos
+
+9. Revisión y aprobación
+
+Aprobado
+
+
+
+
+
+
+
+
+
+
+
 
 
 
