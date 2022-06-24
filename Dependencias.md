@@ -213,6 +213,27 @@ Se uso el programa web "diagrams.net" para la realización del diagrama de casos
 
 Niveles de pruebas que se tendrán en cuenta durante el desarrollo de la App, cumpliendo el objetivo correspondiente a cada fase de prueba para evitar errores o fallas que se pudieran presentar en un futuro en la parte lógica del código o en la parte de interfaz.
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-876847ac-7fff-4354-30a5-647d4862431c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Prueba | Objetivo | Participantes | Ambiente | Método
+-- | -- | -- | -- | --
+Unitario | Detectar los errores que se puedan presentar en los datos correspondientes al programa o  los errores en el algoritmo | Programadores | Desarrollo | caja blanca(funciones internas)
+
+Integración | Detectar los posibles errores que se presenten en las interfaces y posibles errores en la relación entre componentes del sistema | Programadores | Desarrollo | caja blanca (funciones internas)
+-- | -- | -- | -- | --
+
+Unitario | Detectar errores durante la construcción y definición de requerimientos | Analistas | Desarrollo | caja blanca (funciones internas)
+-- | -- | -- | -- | --
+
+Aceptación | Detectar las posibles fallas en la implementación del sistema | Analistas | Productivo | Funcional
+-- | -- | -- | -- | --
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 **Nivel de prueba (Unitario)**
 
 1. ¿Qué hay que probar? 
@@ -292,6 +313,92 @@ R//
 9. Revisión y aprobación
 
 Aprobado
+
+**Nivel de prueba (Unitario)**
+
+1. ¿Qué hay que probar? 
+
+R// Se probará el programa de software 
+
+2. ¿Qué se va a probar? 
+
+R// Se probará si el programa se adecua a los requerimientos establecidos antes del comienzo de la creación del software 
+
+3. ¿Cómo se va a probar? 
+
+R// Los programadores del equipo de trabajo se encargaran de hacer un análisis si los requerimientos propuestos se cumplen durante la ejecución del software
+ 
+4. ¿Cuándo vas a probar? 
+
+R// Se establecerán fechas específicas para probar poco a poco si el software cumple con los requerimientos hasta el momento establecidos y al final se hará un análisis global si el programa terminado cumple con todos los requerimientos creados
+
+5. Criterios de comienzo 
+
+Clasificación de los requerimientos(Funcionales y no Funcionales)
+
+6. Criterios de finalización 
+
+Verificación de los requerimientos cumplidos
+
+7. Entorno 
+
+R// desarrollo
+
+8. Riesgos 
+
+R//
+   * Se puede presentar al momento de la creación de los requerimientos redundancia en estos, o fallos en su especificación
+   * Al momento de verificar, si el software no cumple con los requerimientos puede presentarse en el software fallos o incoherencias al no haber leído y entendido correctamente lo que quiere afirmar cada requerimiento
+
+9. Revisión y aprobación
+
+Aprobado
+
+**Nivel de prueba (Aceptación)**
+
+1. ¿Qué hay que probar? 
+
+R// Se probará el programa de software 
+
+2. ¿Qué se va a probar? 
+
+R// Se probará si el programa presenta errores a la hora de su ejecución evaluando todos los aspectos y resultados posibles en el programa  
+
+3. ¿Cómo se va a probar? 
+
+R// Los programadores del equipo de trabajo se encargaran de hacer un análisis adecuado sobre toda la implementación en base al software 
+
+4. ¿Cuándo vas a probar? 
+
+R// Al momento de que se termine de ingresar los datos pedidos y selecciona la acción a realizar, se ejecutará para verificar si los resultados son los esperados
+
+5. Criterios de comienzo 
+
+Prototipo creado en base a las ideas del grupo de trabajo
+
+6. Criterios de finalización 
+
+Software que se encargue de enviar los resultados esperados al  usuario final
+
+7. Entorno 
+
+R// Productivo
+
+8. Riesgos 
+
+R//
+  * Se puede presentar al momento de la ejecución que el resultado arrojado por el software no sea el adecuado para lo pedido por el usuario 
+  * Un riesgo posible y que se puede presentar a la hora de la ejecución del software es que no se muestre en pantalla la interfaz y solo muestre la pantalla en negro 
+
+9. Revisión y aprobación
+
+Aprobado
+
+
+
+
+
+
 
 
 
